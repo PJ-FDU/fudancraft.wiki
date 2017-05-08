@@ -1,0 +1,1 @@
+[Cocos2dx 3.0 过渡篇（二十七）C++11多线程std::thread的简单使用(下)](http://blog.csdn.net/star530/article/details/24187103)
